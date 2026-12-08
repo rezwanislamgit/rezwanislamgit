@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:0f2027,50:203a43,100:2c5364&height=140&text=Md.%20Rezwan%20Islam&fontSize=42&fontColor=ffffff&animation=fadeIn" width="100%" alt="Md. Rezwan Islam" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:6a11cb,100:2575fc&height=220&text=Md.%20Rezwan%20Islam&fontSize=44&fontColor=ffffff&stroke=2575fc&strokeWidth=1&animation=twinkling" width="100%" alt="Md. Rezwan Islam" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2575FC&center=true&vCenter=true&width=600&lines=Hi+there%2C+I'm+Rezwan+%F0%9F%91%8B;Energy+Science+and+Engineering+Student;Learning+Machine+Learning" alt="Typing introduction" />
 
